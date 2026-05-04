@@ -50,8 +50,5 @@ Implement a user authentication system with secure login and registration functi
    ```
    Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## 📸 Preview
-*(Add screenshots or a GIF of your landing page, login page, and dashboard here)*
-
 ---
 **Developed during the Prodigy InfoTech Full-Stack Web Development Internship.**
